@@ -26,6 +26,7 @@ struct MyExFraming
 	uint64_t d_bufEnd=0;
 	void parseData(const string& pkt1)
 	{
+		static_assert(SIZE);
 		uint64_t availCapacity=SIZE - d_bufEnd;
 		uint64_t incomingidx=0;
 		while(incomingidx < pkt1.length())
